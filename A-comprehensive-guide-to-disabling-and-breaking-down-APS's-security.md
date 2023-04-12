@@ -13,4 +13,7 @@ There are 2 major ways to acquire admin on your computer.
 Both have their ups and downs, however, the recovery mode method is admin in a traditional sense, whereas the terminal method is much hackier and unreliable.
 
 **Proceed to Recovery Mode Method**
+
+***
+
 **Proceed to Terminal Method**
