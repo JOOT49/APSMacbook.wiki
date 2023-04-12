@@ -1,0 +1,1 @@
+** EVERY time you modify your computer, there is always the potential APS to patch or punish those who use it. It's rare but still possible. Do NOT tell ITCs where or how you figured this out!**
