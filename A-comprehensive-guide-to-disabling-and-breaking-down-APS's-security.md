@@ -1,4 +1,4 @@
-# A comprehensive guide to disabling and breaking down APS's security
+
 ### End Goals:
 By the end of this tutorial, your APS Macbook will have permanent admin privileges and completely disabled the content filter, also known as "Lightspeed"
 
@@ -12,5 +12,5 @@ There are 2 major ways to acquire admin on your computer.
 
 Both have their ups and downs, however, the recovery mode method is admin in a traditional sense, whereas the terminal method is much hackier and unreliable.
 
-### Proceed to Recovery Mode Method
-### Proceed to Terminal Method
+**Proceed to Recovery Mode Method**
+**Proceed to Terminal Method**
