@@ -10,7 +10,7 @@ There is 1 major way to acquire admin on your computer.
 * Recovery Mode 
 
 
-***
+
 [**Proceed to Recovery Mode Method**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
 
 # Disabling LightSpeed
