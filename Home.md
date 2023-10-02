@@ -15,6 +15,4 @@ Both have their ups and downs, however, the recovery mode method is admin in a t
 ***
 [**Proceed to Recovery Mode Method**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
 
-***
 
-[**Proceed to Terminal Method**](https://github.com/JOOT49/APSMacbook/wiki/Terminal-Method)
