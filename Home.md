@@ -13,4 +13,12 @@ There is 1 major way to acquire admin on your computer.
 ***
 [**Proceed to Recovery Mode Method**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
 
+# Disabling LightSpeed
+
+Lightspeed is APS' content blocking system. Disabling it allows the user to visit numerous websites that may have been blocked beforehand 
+
+
+***
+[**Proceed to LightSpeedExploit**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
+
 
