@@ -67,7 +67,7 @@ The way this method of admin works is quite simple. MacOS stores whether or not 
 32. Navigate to ```Users & Groups```
 <img src="https://user-images.githubusercontent.com/95059006/231614979-457fd24f-fd4d-451c-8807-a12382d37458.png" width="512">
 
-33. Click on the lock to make changes, and enter your password
+33. Click on the lock to make changes, and enter the password for the account you just created
 <img src="https://user-images.githubusercontent.com/95059006/231614998-2b78ec1e-aabb-4447-b67e-3113fc011272.png" width="512">
 
 34. In the ```Other Users``` popup, select your user
