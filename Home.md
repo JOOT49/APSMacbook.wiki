@@ -19,6 +19,6 @@ Lightspeed is APS' content blocking system. Disabling it allows the user to visi
 
 
 ***
-[**Proceed to LightSpeedExploit**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
+[**Proceed to LightSpeed Exploit**](https://github.com/JOOT49/APSMacbook/wiki/LightSpeed-Exploit)
 
 
