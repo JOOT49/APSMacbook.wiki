@@ -6,11 +6,9 @@ By the end of this tutorial, your APS Macbook will have permanent admin privileg
 
 # Aquiring admin
 
-There are 2 major ways to acquire admin on your computer. 
+There is 1 major way to acquire admin on your computer. 
 * Recovery Mode 
-* Terminal Method
 
-Both have their ups and downs, however, the recovery mode method is admin in a traditional sense, whereas the terminal method is much hackier and unreliable.
 
 ***
 [**Proceed to Recovery Mode Method**](https://github.com/JOOT49/APSMacbook/wiki/Recovery-Mode-Method)
