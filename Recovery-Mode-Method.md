@@ -55,7 +55,7 @@ The way this method of admin works is quite simple. MacOS stores whether or not 
 20. For both the ```Full name``` field and the ```Account name``` field, type the same thing: ```STUDENTID-student-SerialNumber``` replacing STUDENTID for your Student ID, and SerialNumber with your computers Serial Number
 21. To find your serial number, look at the bottom of the laptop and find where it says "serial", it will be towards the top of the Macbook
 22. Set a password that is random and you won't forget Eg. 12345
-23. AFTER VERIFYING CAREFULLY THAT THE ENTERED INFO IS CORRECT, Press continue
+23. AFTER VERIFYING CAREFULLY THAT THE ENTERED INFO IS CORRECT, Press continue (Please note that the student id and serial number here are NOT mine)
 <img src="https://user-images.githubusercontent.com/95059006/231614843-c0638beb-93d6-4da6-a0ec-d0db5f54a0a4.png" width="512">
 
 24. Press continue on the ```Location Services``` popup
