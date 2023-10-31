@@ -13,6 +13,7 @@ The way this method of admin works is quite simple. MacOS stores whether or not 
 # Tutorial
 **Read the tutorial FULLY before attempting**
 **Before Starting, you must either be connected to APS wifi or have no wifi whatsoever**
+
 **If you are doing this on APS wifi, do NOT accept the certificate that pops up during setup**
 1. Shut down your computer.
 2. Turn on your computer, and hold the button until the ```Continue holding for startup options``` text appears
