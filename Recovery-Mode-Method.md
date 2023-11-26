@@ -1,3 +1,4 @@
+## APS Macbooks are being reimaged the week of 11/26/23, there is no avoiding this, and all admin keys will be wiped. This guide no longer works. 
 **IF YOUR MACBOOK HAS BEEN REIMAGED RECENTLY OR IS NEW, THIS METHOD WILL NO LONGER WORK**
 
 **TRY TO _AVOID_ GETTING YOUR LAPTOP REIMAGED IN ORDER TO KEEP YOUR ADMIN**
